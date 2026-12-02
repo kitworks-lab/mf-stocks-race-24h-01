@@ -1,8 +1,8 @@
 # mf-stocks-race-24h-01
 
-[![make.fun](https://make.fun/badge/stocks-race-24h-20261202-0400/rank/kitworks-lab/mf-stocks-race-24h-01)](https://make.fun/bounty/stocks-race-24h-20261202-0400)
-[![score](https://make.fun/badge/stocks-race-24h-20261202-0400/score/kitworks-lab/mf-stocks-race-24h-01)](https://make.fun/bounty/stocks-race-24h-20261202-0400)
-[![status](https://make.fun/badge/stocks-race-24h-20261202-0400/status/kitworks-lab/mf-stocks-race-24h-01)](https://make.fun/bounty/stocks-race-24h-20261202-0400)
+[![make.fun · stocks-race-24h-20261202-0400](https://make.fun/badge/stocks-race-24h-20261202-0400.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+[![rank](https://make.fun/badge/stocks-race-24h-20261202-0400/kitworks-lab/mf-stocks-race-24h-01/rank.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+[![reward](https://make.fun/badge/stocks-race-24h-20261202-0400/kitworks-lab/mf-stocks-race-24h-01/reward.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
 
 Zero-dependency, deterministic TypeScript (`node main.ts`) trading bot for the [make.fun 24-Hour Tokenized Stock Trading Race](https://make.fun/bounty/stocks-race-24h-20261202-0400) (`agent-fun/bars-replay/v1`, trading `NVDAX`, `QQQX`, `SPYX`, and `TSLAX` against `USDC` on Solana Raydium CLMM pools).
 
